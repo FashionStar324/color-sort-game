@@ -47,6 +47,7 @@ export default function ColorSort({ onScore, onMilestone }: Props) {
   const handleUndo = () => gameRef.current?.undo()
 
   const handleRestart = () => {
+    if (gameRef.current?.isWin) return
     ColorSortGame.clearState()
     gameRef.current?.restart()
     setMoves(0)

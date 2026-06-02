@@ -506,6 +506,8 @@ export class ColorSortGame {
     }
   }
 
+  get isWin(): boolean { return this.winState }
+
   // ── Teardown ───────────────────────────────────────────────────────────
 
   destroy() {
